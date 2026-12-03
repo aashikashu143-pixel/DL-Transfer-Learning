@@ -405,6 +405,7 @@ Include classification report here
 ### New Sample Data Prediction
 
 <img width="328" height="371" alt="image" src="https://github.com/user-attachments/assets/4f29c8d6-72c9-4376-b105-f07c93b4d782" />
+<img width="328" height="371" alt="image" src="https://github.com/user-attachments/assets/da183b34-e3f7-4eeb-96e8-322ef429e4f3" />
 
 
 Include your sample input and output here
